@@ -1,0 +1,91 @@
+training_site,test_site,sentence,label,predicted
+Amazon,Amazon,Incredible!.,1,0
+Amazon,Amazon,"For a product that costs as much as this one does, I expect it to work far better and with greater ease than this thing does.",0,1
+Amazon,Amazon,Due to this happening on every call I was forced to stop using this headset.,0,1
+Amazon,Amazon,"My phone sounded OK ( not great - OK), but my wife's phone was almost totally unintelligible, she couldn't understand a word being said on it.",0,1
+Amazon,Amazon,Car charger as well as AC charger are included to make sure you never run out of juice.Highy recommended,1,0
+Amazon,Amazon,"The mic there is a joke, and the volume is quite low.",0,1
+Amazon,Amazon,Much less than the jawbone I was going to replace it with.,1,0
+Amazon,Amazon,worthless product.,0,1
+Amazon,Amazon,"It's so stupid to have to keep buying new chargers, car chargers, cradles, headphones and car kits every time a new phone comes out.",0,1
+Amazon,Amazon,the charger worked for about a week and then completely stopped charging my phone.,0,1
+Amazon,IMDb,See it with your kids if you have a chance--it will open up some amazing dialog about how far race relations have come in the last 50 years.,1,0
+Amazon,IMDb,It just blew.,0,1
+Amazon,IMDb,You truly take this journey through the eyes and soul of a child.,1,0
+Amazon,IMDb,NOBODY identifies with these characters because they're all cardboard cutouts and stereotypes (or predictably reverse-stereotypes).,0,1
+Amazon,IMDb,""" In fact, it's hard to remember that the part of Ray Charles is being acted, and not played by the man himself.",1,0
+Amazon,IMDb,"As a courtroom drama, it's compelling, as an indictment on the American justice system, it's frightening.",1,0
+Amazon,IMDb,It failed to convey the broad sweep of landscapes that were a great part of the original.,0,1
+Amazon,IMDb,"When a song could explain the emotions of the subjects better, such as when Jay Adams' unfortunate life was a subject of talk, the song Old Man by Neil Young was played, which evokes many emotions.",1,0
+Amazon,IMDb,"It's quite simply the highest, most superlative form of cinema imaginable.",1,0
+Amazon,IMDb,"Predictable, but not a bad watch.",1,0
+Amazon,Yelp,Awesome selection of beer.,1,0
+Amazon,Yelp,"Host staff were, for lack of a better word, BITCHES!",0,1
+Amazon,Yelp,I was seated immediately.,1,0
+Amazon,Yelp,I found this place by accident and I could not be happier.,1,0
+Amazon,Yelp,"A couple of months later, I returned and had an amazing meal.",1,0
+Amazon,Yelp,Nicest Chinese restaurant I've been in a while.,1,0
+Amazon,Yelp,I miss it and wish they had one in Philadelphia!,1,0
+Amazon,Yelp,You can't beat that.,1,0
+Amazon,Yelp,"This really is how Vegas fine dining used to be, right down to the menus handed to the ladies that have no prices listed.",1,0
+Amazon,Yelp,How awesome is that.,1,0
+IMDb,Amazon,And none of the tones is acceptable.,0,1
+IMDb,Amazon,Freezes frequently4.,0,1
+IMDb,Amazon,Lately they have been extremely nice and helpful on the phone.,1,0
+IMDb,Amazon,We would recommend these to others.,1,0
+IMDb,Amazon,I was looking for this headset for a long time and now that I've got it I couldn't be happier.,1,0
+IMDb,Amazon,I have been very satisfied with this cell phone from day one.,1,0
+IMDb,Amazon,Much less than the jawbone I was going to replace it with.,1,0
+IMDb,Amazon,worthless product.,0,1
+IMDb,Amazon,"A week later after I activated it, it suddenly died.",0,1
+IMDb,Amazon,the charger worked for about a week and then completely stopped charging my phone.,0,1
+IMDb,IMDb,"first of all, there are enough racial stereotypes and racial jokes to offend everyone.",0,1
+IMDb,IMDb,"On the negative, it's insipid enough to cause regret for another 2 hours of life wasted in front of the screen.",0,1
+IMDb,IMDb,"As a courtroom drama, it's compelling, as an indictment on the American justice system, it's frightening.",1,0
+IMDb,IMDb,It failed to convey the broad sweep of landscapes that were a great part of the original.,0,1
+IMDb,IMDb,"Predictable, but not a bad watch.",1,0
+IMDb,IMDb,"It has everything you could want... suspense, drama, comedy, confusing subplots, native americans, brain eating... If you're looking for the be-all, end-all of brainsucking movies, look no further.",1,0
+IMDb,IMDb,Having to humour him just to get by and get through the day was so apt.,1,0
+IMDb,IMDb,"I was totally fascinated by the music, the dancing... everything.",1,0
+IMDb,IMDb,"Both films are terrible, but to the credit of the 1986 version, it was watchable.",0,1
+IMDb,IMDb,The film looks cheap and bland.,0,1
+IMDb,Yelp,say bye bye to your tip lady!,0,1
+IMDb,Yelp,Hard to judge whether these sides were good because we were grossed out by the melted styrofoam and didn't want to eat it for fear of getting sick.,0,1
+IMDb,Yelp,I was seated immediately.,1,0
+IMDb,Yelp,"If it were possible to give them zero stars, they'd have it.",0,1
+IMDb,Yelp,I found this place by accident and I could not be happier.,1,0
+IMDb,Yelp,Nicest Chinese restaurant I've been in a while.,1,0
+IMDb,Yelp,You can't beat that.,1,0
+IMDb,Yelp,"This really is how Vegas fine dining used to be, right down to the menus handed to the ladies that have no prices listed.",1,0
+IMDb,Yelp,A lady at the table next to us found a live green caterpillar In her salad.,0,1
+IMDb,Yelp,"The meat was pretty dry, I had the sliced brisket and pulled pork.",0,1
+Yelp,Amazon,And none of the tones is acceptable.,0,1
+Yelp,Amazon,We would recommend these to others.,1,0
+Yelp,Amazon,Due to this happening on every call I was forced to stop using this headset.,0,1
+Yelp,Amazon,I was looking for this headset for a long time and now that I've got it I couldn't be happier.,1,0
+Yelp,Amazon,"The mic there is a joke, and the volume is quite low.",0,1
+Yelp,Amazon,It finds my cell phone right away when I enter the car.,1,0
+Yelp,Amazon,Much less than the jawbone I was going to replace it with.,1,0
+Yelp,Amazon,"It's so stupid to have to keep buying new chargers, car chargers, cradles, headphones and car kits every time a new phone comes out.",0,1
+Yelp,Amazon,Everything about this product is wrong.First,0,1
+Yelp,Amazon,Very Displeased.,0,1
+Yelp,IMDb,"first of all, there are enough racial stereotypes and racial jokes to offend everyone.",0,1
+Yelp,IMDb,NOBODY identifies with these characters because they're all cardboard cutouts and stereotypes (or predictably reverse-stereotypes).,0,1
+Yelp,IMDb,""" In fact, it's hard to remember that the part of Ray Charles is being acted, and not played by the man himself.",1,0
+Yelp,IMDb,It failed to convey the broad sweep of landscapes that were a great part of the original.,0,1
+Yelp,IMDb,"When a song could explain the emotions of the subjects better, such as when Jay Adams' unfortunate life was a subject of talk, the song Old Man by Neil Young was played, which evokes many emotions.",1,0
+Yelp,IMDb,"It's quite simply the highest, most superlative form of cinema imaginable.",1,0
+Yelp,IMDb,The least said about the acting the better.,0,1
+Yelp,IMDb,"Predictable, but not a bad watch.",1,0
+Yelp,IMDb,I advise you to look out for it.,1,0
+Yelp,IMDb,"It has everything you could want... suspense, drama, comedy, confusing subplots, native americans, brain eating... If you're looking for the be-all, end-all of brainsucking movies, look no further.",1,0
+Yelp,Yelp,I was seated immediately.,1,0
+Yelp,Yelp,This place is horrible and way overpriced.,0,1
+Yelp,Yelp,The place was not clean and the food oh so stale!,0,1
+Yelp,Yelp,I found this place by accident and I could not be happier.,1,0
+Yelp,Yelp,Nicest Chinese restaurant I've been in a while.,1,0
+Yelp,Yelp,You can't beat that.,1,0
+Yelp,Yelp,"The meat was pretty dry, I had the sliced brisket and pulled pork.",0,1
+Yelp,Yelp,Never had anything to complain about here.,1,0
+Yelp,Yelp,What I really like there is the crepe station.,1,0
+Yelp,Yelp,The buffet is small and all the food they offered was BLAND.,0,1

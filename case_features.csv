@@ -1,0 +1,22 @@
+training_site,test_site,sentence,term,contribution
+Amazon,IMDb,"Predictable, but not a bad watch.",bad,-0.5691866114423706
+Amazon,IMDb,"Predictable, but not a bad watch.",but,-0.039467168201211614
+Amazon,IMDb,"Predictable, but not a bad watch.",but not,-0.07552753451147194
+Amazon,IMDb,"Predictable, but not a bad watch.",not,-0.8601011088137652
+Amazon,Yelp,I was seated immediately.,was,-0.5675931248831615
+IMDb,IMDb,"Predictable, but not a bad watch.",bad,-0.6651133407282277
+IMDb,IMDb,"Predictable, but not a bad watch.",but,-0.007552460018319677
+IMDb,IMDb,"Predictable, but not a bad watch.",but not,-0.05904944845302909
+IMDb,IMDb,"Predictable, but not a bad watch.",not,-0.2831343914593151
+IMDb,IMDb,"Predictable, but not a bad watch.",not bad,0.0658785722207927
+IMDb,IMDb,"Predictable, but not a bad watch.",predictable,-0.1543396495319114
+IMDb,IMDb,"Predictable, but not a bad watch.",watch,0.005445445769998264
+IMDb,Yelp,I was seated immediately.,was,-0.6212087749750984
+Yelp,IMDb,"Predictable, but not a bad watch.",bad,-0.44213666193880885
+Yelp,IMDb,"Predictable, but not a bad watch.",but,-0.2217233207868223
+Yelp,IMDb,"Predictable, but not a bad watch.",but not,-0.035215397703322104
+Yelp,IMDb,"Predictable, but not a bad watch.",not,-0.6676173311634994
+Yelp,IMDb,"Predictable, but not a bad watch.",watch,0.08657207303627591
+Yelp,Yelp,I was seated immediately.,immediately,-0.07874997927923144
+Yelp,Yelp,I was seated immediately.,seated,0.05064293394780992
+Yelp,Yelp,I was seated immediately.,was,-0.10468829390554316

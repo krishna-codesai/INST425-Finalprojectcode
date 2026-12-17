@@ -1,0 +1,10 @@
+training_site,test_site,TN,FP,FN,TP
+Amazon,Amazon,74,26,20,78
+Amazon,IMDb,78,22,51,49
+Amazon,Yelp,84,16,37,63
+IMDb,Amazon,67,33,22,76
+IMDb,IMDb,80,20,20,80
+IMDb,Yelp,75,25,30,70
+Yelp,Amazon,75,25,23,75
+Yelp,IMDb,76,24,41,59
+Yelp,Yelp,82,18,18,82

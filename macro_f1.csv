@@ -1,0 +1,4 @@
+training_site,Amazon,IMDb,Yelp
+Amazon,0.768,0.627,0.732
+IMDb,0.722,0.800,0.725
+Yelp,0.758,0.673,0.820

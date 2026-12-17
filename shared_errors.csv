@@ -1,0 +1,42 @@
+test_site,sentence,label,models
+Amazon,)Setup couldn't have been simpler.,1,3
+Amazon,Cheap but hey it works.. Was pleasantly suprised given the low cost of this item.,1,3
+Amazon,I bought this phone as a replacement for my StarTac and have regretted it since.,0,3
+Amazon,I did not have any problem with this item and would order it again if needed.,1,3
+Amazon,I ended up sliding it on the edge of my pants or back pockets instead.,1,3
+Amazon,"I have this phone and it is a thorn in my side, I really abhor it.",0,3
+Amazon,"I like the fact that it rests lightly against your ear, rather than inside.",1,3
+Amazon,I ordered this product first and was unhappy with it immediately.,0,3
+Amazon,Much less than the jawbone I was going to replace it with.,1,3
+Amazon,"Muddy, low quality sound, and the casing around the wire's insert was poorly super glued and slid off.",0,3
+Amazon,The delivery was on time.,1,3
+Amazon,"The loudspeaker option is great, the bumpers with the lights is very ... appealing.",0,3
+Amazon,This product is very High quality Chinese CRAP!!!!!!,0,3
+Amazon,Used and dirty.,0,3
+IMDb,Anne Heche was utterly convincing.,1,3
+IMDb,Highly unrecommended.,0,3
+IMDb,I don't think you will be disappointed.,1,3
+IMDb,"I was totally fascinated by the music, the dancing... everything.",1,3
+IMDb,It failed to convey the broad sweep of landscapes that were a great part of the original.,0,3
+IMDb,"It has everything you could want... suspense, drama, comedy, confusing subplots, native americans, brain eating... If you're looking for the be-all, end-all of brainsucking movies, look no further.",1,3
+IMDb,Now this is a movie I really dislike.,0,3
+IMDb,PS the only scene in the movie that was cool is when the central character finds her room blown up.,1,3
+IMDb,"Predictable, but not a bad watch.",1,3
+IMDb,"Speaking of the music, it is unbearably predictably and kitchy.",0,3
+IMDb,This second appearance of Mickey Mouse (following the silent PLANE CRAZY earlier that year) is probably his most famous film--mostly because it was so ground-breaking.,1,3
+IMDb,"To be honest with you, this is unbelievable nonsense and very foolish.",0,3
+Yelp,And the beans and rice were mediocre at best.,0,3
+Yelp,I found this place by accident and I could not be happier.,1,3
+Yelp,I was seated immediately.,1,3
+Yelp,I'm super pissd.,0,3
+Yelp,Nicest Chinese restaurant I've been in a while.,1,3
+Yelp,"Not a weekly haunt, but definitely a place to come back to every once in a while.",1,3
+Yelp,"Not to mention the combination of pears, almonds and bacon is a big winner!",1,3
+Yelp,"Now the burgers aren't as good, the pizza which used to be amazing is doughy and flavorless.",0,3
+Yelp,"Perfect for someone (me) who only likes beer ice cold, or in this case, even colder.",1,3
+Yelp,The buffet is small and all the food they offered was BLAND.,0,3
+Yelp,The food wasn't good.,0,3
+Yelp,This place deserves one star and 90% has to do with the food.,0,3
+Yelp,We made the drive all the way from North Scottsdale... and I was not one bit disappointed!,1,3
+Yelp,What I really like there is the crepe station.,1,3
+Yelp,You can't beat that.,1,3
